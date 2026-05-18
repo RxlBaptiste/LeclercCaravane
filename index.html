@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Objectif Caravane 2026 | Pilote Chou-Fleur</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Tracé de la route sinueuse en arrière-plan */
+      .road-bg {
+        background-image:
+          radial-gradient(
+            circle at 20% 15%,
+            transparent 58%,
+            #e2e8f0 60%,
+            #e2e8f0 62%,
+            transparent 64%
+          ),
+          radial-gradient(
+            circle at 80% 45%,
+            transparent 58%,
+            #e2e8f0 60%,
+            #e2e8f0 62%,
+            transparent 64%
+          ),
+          radial-gradient(
+            circle at 20% 75%,
+            transparent 58%,
+            #e2e8f0 60%,
+            #e2e8f0 62%,
+            transparent 64%
+          );
+        background-size: 100% 3200px;
+        background-repeat: no-repeat;
+      }
+
+      /* Transition douce pour l'effet miroir */
+      #caravane-char img {
+        transition: transform 0.2s ease-in-out;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-slate-50 text-slate-900 font-sans antialiased overflow-x-hidden"
+  >
+    <div
+      class="absolute top-0 inset-x-0 h-full road-bg z-0 pointer-events-none opacity-30 hidden md:block"
+    ></div>
+
+    <div
+      id="caravane-char"
+      class="fixed top-28 left-1/2 z-30 w-44 sm:w-56 h-auto pointer-events-none transition-transform duration-100 ease-out hidden md:block"
+    >
+      <img
+        id="char-img"
+        src="char_chou_fleur.png"
+        alt="Char Chou-Fleur Leclerc"
+        class="w-full h-auto drop-shadow-[0_12px_20px_rgba(0,102,204,0.25)]"
+      />
+    </div>
+
+    <nav
+      class="fixed top-0 inset-x-0 bg-slate-100/70 backdrop-blur-md border-b border-slate-200/60 z-40 px-6 py-4"
+    >
+      <div class="max-w-6xl mx-auto flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <span
+            class="font-mono text-xs font-bold tracking-widest text-slate-500"
+          >
+            SÉLECTION CARAVANE E.LECLERC 2026
+          </span>
+
+          <img
+            id="chou-img"
+            src="icons8-chou-fleur-64.png"
+            alt="Chou-Fleur Leclerc"
+            class="w-7 h-7"
+          />
+        </div>
+      </div>
+    </nav>
+
+    <header
+      class="relative min-h-screen flex items-center justify-center bg-slate-900 text-white overflow-hidden pt-16"
+    >
+      <div class="absolute inset-0 z-0">
+        <img
+          src="Header.jpg"
+          alt="Peloton"
+          class="w-full h-full object-cover opacity-25"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/60 to-transparent"
+        ></div>
+      </div>
+
+      <div class="relative max-w-4xl mx-auto text-center px-6 z-10 space-y-8">
+        <div
+          class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/10"
+        >
+          <span class="w-2 h-2 rounded-full bg-orange-500 animate-pulse"></span>
+          <span class="text-xs font-mono tracking-wider uppercase"
+            >Poste : Conducteur de l'équipage Chou-Fleur
+            <p class="text-slate-300 text-sx tracking-wide">
+              Baptiste Rouxel • 26 ans • Bretagne
+            </p></span
+          >
+        </div>
+        <h1
+          class="text-5xl sm:text-7xl font-extrabold tracking-tight leading-none"
+        >
+          Prêt à prendre <br /><span class="text-orange-500">le départ du</span>
+          Tour 2026.
+        </h1>
+        <p
+          class="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto font-light leading-relaxed"
+        >
+          Passionné de vélo, d’endurance et de grands événements populaires, je
+          souhaite rejoindre l’équipage de la caravane E.Leclerc 2026 pour vivre
+          le Tour de France de l’intérieur et partager cette énergie unique avec
+          le public.
+        </p>
+        <div class="pt-4">
+          <a
+            href="#etape1"
+            class="inline-block bg-orange-500 hover:bg-orange-600 text-white px-8 py-3.5 rounded-lg font-bold shadow-lg shadow-orange-500/20 transition-all transform hover:-translate-y-0.5"
+          >
+            Prendre le départ
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section class="max-w-6xl mx-auto px-6 py-24">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <!-- PHOTO -->
+        <div class="relative">
+          <img
+            src="profil.jpg"
+            alt="Baptiste Rouxel"
+            class="w-full max-w-lg mx-auto rounded-3xl shadow-2xl object-cover border border-slate-200"
+          />
+
+          <div
+            class="absolute -bottom-5 left-1/2 -translate-x-1/2 bg-orange-500 text-white px-5 py-2 rounded-full text-sm font-bold shadow-lg"
+          >
+            DOSSARD #22130
+          </div>
+        </div>
+
+        <!-- TEXTE -->
+        <div class="space-y-8">
+          <div>
+            <span
+              class="text-xs font-mono font-bold tracking-widest text-orange-500 uppercase"
+            >
+              Profil du candidat
+            </span>
+
+            <h2
+              class="text-5xl font-extrabold text-slate-900 mt-4 leading-tight"
+            >
+              Baptiste Rouxel
+            </h2>
+
+            <p class="text-slate-500 text-lg mt-2">
+              26 ans • Bretagne • Développeur web
+            </p>
+          </div>
+
+          <p class="text-slate-600 text-lg leading-relaxed">
+            Passionné par les projets créatifs, le vélo et les grands événements
+            populaires, je souhaite rejoindre l’aventure de la caravane
+            E.Leclerc 2026 pour vivre le Tour de France de l’intérieur.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div
+              class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm"
+            >
+              <span class="text-xs font-mono text-slate-400 uppercase">
+                Sports
+              </span>
+
+              <p class="text-slate-600 mt-2 leading-relaxed">
+                Cyclisme sur route, course à pied et endurance.
+              </p>
+            </div>
+
+            <div
+              class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm"
+            >
+              <span class="text-xs font-mono text-slate-400 uppercase">
+                Disponibilité
+              </span>
+
+              <p class="text-slate-600 mt-2 leading-relaxed">
+                Disponible pour la durée complète du Tour 2026.
+                <br />
+                Permis B depuis 2018.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-6 py-24 space-y-28 relative z-10">
+      <section id="etape1" class="grid grid-cols-12">
+        <div
+          class="col-span-12 md:col-start-7 md:col-span-6 bg-white p-9 rounded-2xl shadow-xl shadow-slate-200/60 border border-slate-200/80 space-y-4 hover:-translate-y-1 hover:shadow-2xl hover:border-orange-300 transition-all duration-300"
+        >
+          <span
+            class="text-xs font-mono font-bold text-blue-600 uppercase tracking-widest"
+            >Étape 01 • Conduite / Rigueur</span
+          >
+          <h2 class="text-2xl font-bold text-slate-900">
+            Garder le rythme jusqu’à l’arrivée
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            Les journées du Tour sont longues, intenses et demandent beaucoup
+            d’énergie du matin jusqu’au soir. Habitué aux rythmes soutenus et
+            aux journées dynamiques, je sais rester sérieux, impliqué et garder
+            une bonne concentration tout au long d’un événement.
+          </p>
+        </div>
+      </section>
+
+      <section id="etape2" class="grid grid-cols-12">
+        <div
+          class="col-span-12 md:col-span-6 bg-white p-9 rounded-2xl shadow-xl shadow-slate-200/60 border border-slate-200/80 space-y-4 hover:-translate-y-1 hover:shadow-2xl hover:border-orange-300 transition-all duration-300"
+        >
+          <span
+            class="text-xs font-mono font-bold text-orange-500 uppercase tracking-widest"
+            >Étape 02 • Bretagne</span
+          >
+          <h2 class="text-2xl font-bold text-slate-900">
+            Entre Bretagne et passion du vélo
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            Originaire de Bretagne, une région où le vélo est très présent, je
+            pratique régulièrement le cyclisme sur route et j’apprécie
+            particulièrement l’ambiance unique des grands événements populaires.
+            Rejoindre la caravane E.Leclerc serait pour moi une expérience aussi
+            originale qu’inoubliable.
+          </p>
+        </div>
+      </section>
+
+      <section id="etape3" class="grid grid-cols-12">
+        <div
+          class="col-span-12 md:col-start-7 md:col-span-6 bg-white p-9 rounded-2xl shadow-xl shadow-slate-200/60 border border-slate-200/80 space-y-4 hover:-translate-y-1 hover:shadow-2xl hover:border-orange-300 transition-all duration-300"
+        >
+          <span
+            class="text-xs font-mono font-bold text-blue-600 uppercase tracking-widest"
+            >Étape 03 • Ambiance</span
+          >
+          <h2 class="text-2xl font-bold text-slate-900">
+            Vivre l’événement de l’intérieur
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            Ce qui m’attire dans la caravane du Tour, c’est autant l’ambiance
+            que l’expérience humaine derrière l’événement. J’aime les projets
+            qui bougent, les journées différentes et le fait de partager quelque
+            chose avec des milliers de personnes tout au long du parcours.
+          </p>
+        </div>
+      </section>
+
+      <section id="etape4" class="grid grid-cols-12">
+        <div
+          class="col-span-12 md:col-span-6 bg-white p-9 rounded-2xl shadow-xl shadow-slate-200/60 border border-slate-200/80 space-y-4 hover:-translate-y-1 hover:shadow-2xl hover:border-orange-300 transition-all duration-300"
+        >
+          <span
+            class="text-xs font-mono font-bold text-orange-500 uppercase tracking-widest"
+            >Étape 04 • Endurance</span
+          >
+          <h2 class="text-2xl font-bold text-slate-900">Endurance validée</h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            Je pratique régulièrement le vélo sur route ainsi que la course à
+            pied, parfois sur de longues distances. Les journées intenses, les
+            kilomètres et le rythme soutenu du Tour ne me font pas peur. Au
+            contraire, c’est exactement ce type d’aventure que j’ai envie de
+            vivre.
+          </p>
+        </div>
+      </section>
+
+      <section id="etape5" class="grid grid-cols-12">
+        <div
+          class="col-span-12 md:col-start-7 md:col-span-6 bg-white p-9 rounded-2xl shadow-xl shadow-slate-200/60 border border-slate-200/80 space-y-4 hover:-translate-y-1 hover:shadow-2xl hover:border-orange-300 transition-all duration-300"
+        >
+          <span
+            class="text-xs font-mono font-bold text-blue-600 uppercase tracking-widest"
+            >Étape 05 • Originalité</span
+          >
+          <h2 class="text-2xl font-bold text-slate-900">
+            Une candidature pas comme les autres
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            En tant que développeur web, j’ai voulu créer une candidature
+            différente, plus vivante et plus immersive qu’un simple CV. Ce site
+            représente parfaitement ma manière de fonctionner : être créatif,
+            aller au bout des idées et essayer de proposer quelque chose de
+            mémorable.
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <section
+      class="min-h-screen flex flex-col justify-center items-center px-6 py-24 bg-slate-900 text-white text-center relative overflow-hidden z-10"
+    >
+      <div class="absolute inset-0 z-0 opacity-10">
+        <img
+          src="Footer.jpg"
+          alt="Cyclisme"
+          class="w-full h-full object-cover"
+        />
+      </div>
+
+      <div class="max-w-2xl mx-auto space-y-8 relative z-10">
+        <div class="text-4xl">🏁</div>
+        <span
+          class="text-xs font-bold font-mono tracking-widest text-orange-400 uppercase"
+          >Fin de l'étape</span
+        >
+        <h2 class="text-4xl sm:text-5xl font-extrabold tracking-tight">
+          Prêt pour le grand départ.
+        </h2>
+        <p
+          class="text-slate-400 font-light text-lg max-w-xl mx-auto leading-relaxed"
+        >
+          Permis valide, motivation à 100%, sérieux et envie de vivre une
+          aventure humaine embarqués à bord.
+        </p>
+
+        <div
+          class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4"
+        >
+          <a
+            href="mailto:baptisterouxel22@gmail.com?subject=Recrutement%20Caravane%202026%20-%20Équipage%20Chou-Fleur"
+            class="w-full sm:w-auto bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-xl font-bold shadow-lg shadow-orange-500/20 transition-all text-center"
+          >
+            Prendre contact
+          </a>
+        </div>
+        <p class="text-slate-500 text-sm mt-4">
+          Baptiste Rouxel • baptisterouxel22@gmail.com • 06 76 60 35 83
+        </p>
+      </div>
+    </section>
+
+    <footer
+      class="py-12 bg-slate-950 text-center text-xs text-slate-500 font-mono relative z-10 border-t border-slate-900"
+    >
+      © 2026 - Conçu sur mesure pour la sélection E.Leclerc × Tour de France
+    </footer>
+
+    <script>
+      const charContainer = document.getElementById("caravane-char");
+      const charImage = document.getElementById("char-img");
+      let lastScrollPercent = 0;
+      let lastSlalomX = 0; // On stocke la dernière position X pour calculer la vraie direction
+
+      window.addEventListener("scroll", () => {
+        const h = document.documentElement;
+        const b = document.body;
+
+        const percent =
+          (h.scrollTop || b.scrollTop) / (h.scrollHeight - h.clientHeight);
+
+        // 1. Déplacement Vertical fluide (Y)
+        const travelY = percent * (window.innerHeight - 260);
+
+        // 2. LE TRÈS GRAND SLALOM Horizontal (X)
+        const amplitudeX = window.innerWidth * 0.36;
+        const slalomX = Math.sin(percent * Math.PI * 3.5) * amplitudeX;
+
+        // 3. Inclinaison dynamique selon la courbe du virage (Rotation)
+        const deltaPercent = percent - lastScrollPercent;
+        const targetRotation = deltaPercent * 6000;
+        const rotationDeg = Math.max(-30, Math.min(30, targetRotation));
+
+        // 4. EFFET MIROIR SUR LES BORDS (DÉTECTION DE DIRECTION)
+        // On regarde si le char est en train de se déplacer vers la gauche ou la droite
+        const movementX = slalomX - lastSlalomX;
+
+        if (movementX < -0.1) {
+          // Le char se déplace vers la GAUCHE -> On applique le miroir
+          charImage.style.transform = "scaleX(-1)";
+        } else if (movementX > 0.1) {
+          // Le char se déplace vers la DROITE -> On remet le sens normal
+          charImage.style.transform = "scaleX(1)";
+        }
+
+        // Application des transformations de trajectoire sur le conteneur principal
+        charContainer.style.transform = `translate(calc(-50% + ${slalomX}px), ${travelY}px) rotate(${rotationDeg}deg)`;
+
+        // Mise à jour des variables pour le prochain scroll
+        lastScrollPercent = percent;
+        lastSlalomX = slalomX;
+      });
+    </script>
+  </body>
+</html>
